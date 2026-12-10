@@ -20,6 +20,6 @@
     "typescript": "^5.9.2"
   },
   "dependencies": {
-    "ws": "^8.21.3"
+    "ws": "^8.23.0"
   }
 }
